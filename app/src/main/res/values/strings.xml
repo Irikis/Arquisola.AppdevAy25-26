@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Toy</string>
+    <string name="hello_world_rico_arquisola">Hello World Rico Arquisola!</string>
+    <string name="labcheck_ccit_lab_readiness">LabCheck - CCIT Lab Readiness</string>
+    <string name="lifecycle_trace_ready">Lifecycle trace ready ...</string>
+    <string name="log_check_in_heartbeat">Log Check-In Heartbeat</string>
+</resources>

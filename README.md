@@ -1,0 +1,2 @@
+# LAB ACT 1
+Discuss what happens to Activity lifecycle states during screen rotation versus pressing the Home button, how Logcat helped verify state order, and what setup or Gradle sync issues you encountered.
